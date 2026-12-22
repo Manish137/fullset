@@ -1,0 +1,9 @@
+android/app/fullset-release.jks
+android/local.properties
+android/build-direct/
+android/.gradle/
+android/app/build/
+test_shots/
+__pycache__/
+*.pyc
+.DS_Store

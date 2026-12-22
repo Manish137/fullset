@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FullSet" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/stage_dark</item>
+        <item name="android:statusBarColor">@color/stage_dark</item>
+        <item name="android:navigationBarColor">@color/stage_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="stage_dark">#0D0B0A</color>
+</resources>
